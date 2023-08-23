@@ -1,0 +1,20 @@
+terraform input.tfvars
+```
+iks_cluster_name = "roks-refresh-portworx-storage"
+ibmcloud_api_key = "mXZ14dHromOJj31G3EUNRi0hpmI4SQ7CvRuEe9L****"
+resource_group = "irt-sandbox"
+px_cluster_name = "px-enterpx-refresh-cluster" #new px cluster name each attempt on same ocp cluster
+#prometheus_url = "http://prometheus:9090"
+region = "us-south"
+pwx_plan = "px-enterprise"
+
+portworx_service_name = "px-enterpx-cloud-refresh"
+portworx_version = "3.0.0"
+namespace = "kube-system"
+cloud_drives_sizes = [1024,1024,1024]
+num_cloud_drives = 3
+max_storage_node_per_zone = 6
+use_cloud_drives = true
+storage_classes = ["ibmc-vpc-block-5iops-tier","ibmc-vpc-block-5iops-tier","ibmc-vpc-block-5iops-tier"]
+
+```
