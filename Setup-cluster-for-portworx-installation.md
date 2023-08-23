@@ -1,5 +1,5 @@
 Welcome to the terraform-ibm-portworx-enterprise wiki!
-
+```
 list nodes with master label
 oc get nodes -l node-role.kubernetes.io/master=
 
@@ -31,3 +31,7 @@ oc get pods -n port-entprz-service
 get the portworx pods
 kubectl exec port-entprz-clust-82323wed-hbbnx  -n port-entprz-service -it /opt/pwx/bin/pxctl status
 kubectl exec port-entprz-clust-82323wed-nrmtq  -n port-entprz-service -it /opt/pwx/bin/pxctl status
+
+list nodes by region,zone and instance-type
+oc get nodes --label-columns failure-domain.beta.kubernetes.io/region,failure-domain.beta.kubernetes.io/zone,beta.kubernetes.io/instance-type
+```
