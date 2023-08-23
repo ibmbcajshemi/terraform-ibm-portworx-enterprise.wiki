@@ -1,4 +1,6 @@
-[terraform.tfvars sample](https://github.com/ibmbcajshemi/terraform-ibm-portworx-enterprise/blob/main/examples/iks-with-cloud-drives/terraform.tfvars.sample)```
+[terraform.tfvars sample](https://github.com/ibmbcajshemi/terraform-ibm-portworx-enterprise/blob/main/examples/iks-with-cloud-drives/terraform.tfvars.sample)
+
+```
 iks_cluster_name = "roks-refresh-portworx-storage"
 ibmcloud_api_key = "mXZ14dHromOJj31G3EUNRi0hpmI4SQ7CvRuEe9L****"
 resource_group = "irt-sandbox"
