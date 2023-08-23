@@ -19,3 +19,10 @@ use_cloud_drives = true
 storage_classes = ["ibmc-vpc-block-5iops-tier","ibmc-vpc-block-5iops-tier","ibmc-vpc-block-5iops-tier"]
 
 ```
+
+
+`install using portworx enterprise form ibm cloud catalog`
+
+
+
+https://ibm.box.com/s/zz779d4xzijd4i6ifc8lwi62xwug19ld
