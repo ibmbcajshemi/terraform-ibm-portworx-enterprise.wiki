@@ -18,3 +18,8 @@ spec:
 ```
 
 https://ibm.ent.box.com/file/1287989973590?s=8qz64r9ncbkr3q0or8b76znsonle73we
+
+
+
+kubectl delete deployment -n <namespace> portworx-operator ??
+uninstall operator ?
