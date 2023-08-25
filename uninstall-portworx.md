@@ -27,4 +27,4 @@ uninstall operator ?
 
 https://cloud.ibm.com/docs/openshift?topic=openshift-storage_portworx_removing#:~:text=sh%20./px_cleanup.sh-,Removing%20Portworx%20from%20your%20cluster,-To%20stop%20billing
 
-[uninstall portworx docs](https://cloud.ibm.com/docs/openshift?topic=openshift-storage_portworx_removing#:~:text=sh%20./px_cleanup.sh-,Removing%20Portworx%20from%20your%20cluster,-To%20stop%20billing)
+[Removing Portworx from your cluster](https://cloud.ibm.com/docs/openshift?topic=openshift-storage_portworx_removing#:~:text=sh%20./px_cleanup.sh-,Removing%20Portworx%20from%20your%20cluster,-To%20stop%20billing)
