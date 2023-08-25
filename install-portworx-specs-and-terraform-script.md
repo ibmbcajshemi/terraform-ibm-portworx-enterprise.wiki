@@ -21,7 +21,7 @@ storage_classes = ["ibmc-vpc-block-5iops-tier","ibmc-vpc-block-5iops-tier","ibmc
 ```
 
 
-`install using portworx enterprise form ibm cloud catalog`
+`install using portworx enterprise from ibm cloud catalog`
 
 
 
