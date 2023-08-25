@@ -17,7 +17,7 @@ spec:
     type: UninstallAndWipe
 ```
 
-https://ibm.box.com/s/8qz64r9ncbkr3q0or8b76znsonle73we
+https://ibm.box.com/s/q3258rteh9ob1hykjt4umgy1iyzwqxwd
 
 
 
