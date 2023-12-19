@@ -13,7 +13,7 @@ portworx_service_name = "px-enterpx-cloud-refresh"
 portworx_version = "3.0.0"
 namespace = "kube-system"
 cloud_drives_sizes = [1024,1024,1024]
-num_cloud_drives = 3
+num_cloud_drives = 3 # multiply num_cloud_drives by  cloud_drive_size to get TiB per node. 3*1024 =3TiB per node.
 max_storage_node_per_zone = 6
 use_cloud_drives = true
 storage_classes = ["ibmc-vpc-block-5iops-tier","ibmc-vpc-block-5iops-tier","ibmc-vpc-block-5iops-tier"]
